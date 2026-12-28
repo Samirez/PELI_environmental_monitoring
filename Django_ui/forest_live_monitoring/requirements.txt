@@ -1,5 +1,5 @@
 asgiref==3.5.2
-certifi==2024.7.4
+certifi==2026.10.18
 charset-normalizer==3.0.1
 distlib==0.3.6
 Django==5.2.16
