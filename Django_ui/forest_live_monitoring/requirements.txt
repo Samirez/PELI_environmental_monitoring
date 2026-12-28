@@ -28,7 +28,7 @@ sqlparse==0.6.1
 toml==0.10.2
 tzdata==2022.6
 uritemplate==3.0.1
-urllib3==2.7.0
+urllib3==2.8.0
 virtualenv==21.14.13
 virtualenv-clone==0.5.7
 wcwidth==0.2.9
